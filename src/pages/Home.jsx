@@ -97,6 +97,43 @@ export default function Home() {
             </div>
           ))}
         </div>
+        {/* Top Chapters Preview */}
+        <div className="mx-5 mb-7">
+          <p className="text-[11px] font-bold uppercase tracking-[0.15em] text-gray-400 mb-3">
+            সবচেয়ে গুরুত্বপূর্ণ Chapters
+          </p>
+          <div className="bg-white border border-black/8 rounded-2xl overflow-hidden">
+            {subjects
+              .flatMap((s) =>
+                s.chapters
+                  .filter((c) => c.priority === "High")
+                  .map((c) => ({ ...c, subjectName: s.nameEn })),
+              )
+              .sort((a, b) => b.examFrequency - a.examFrequency)
+              .slice(0, 5)
+              .map((chapter, i) => (
+                <div
+                  key={i}
+                  className="flex items-center gap-3 px-4 py-3 border-b border-black/5 last:border-0"
+                >
+                  <span className="text-[13px] font-black text-gray-300 w-5 text-center">
+                    {i + 1}
+                  </span>
+                  <div className="flex-1 min-w-0">
+                    <p className="text-[13px] font-semibold text-[#0e0e10] truncate">
+                      {chapter.name}
+                    </p>
+                    <p className="text-[11px] text-gray-400">
+                      {chapter.subjectName}
+                    </p>
+                  </div>
+                  <span className="text-[11px] font-bold text-emerald-600 bg-emerald-50 border border-emerald-100 px-2 py-0.5 rounded-full">
+                    {chapter.examFrequency}x
+                  </span>
+                </div>
+              ))}
+          </div>
+        </div>
 
         {/* Subjects */}
         <div className="px-5 pb-16">
