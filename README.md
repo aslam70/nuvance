@@ -1,16 +1,62 @@
-# React + Vite
+# Nuvance ⚗️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> জাতীয় বিশ্ববিদ্যালয়ের Chemistry students দের জন্য — সঠিক জায়গায় পড়ো, পরীক্ষায় ভালো করো।
 
-Currently, two official plugins are available:
+**Live →** [nuvance-ecru.vercel.app](https://nuvance-ecru.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## কী এই Nuvance?
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Nuvance হলো National University (NU) এর BSc Honours Chemistry students দের জন্য একটি স্মার্ট study tool। বছরের পর বছর previous exam analysis করে কোন chapter থেকে কত বেশি প্রশ্ন আসে — সেটা priority হিসেবে দেখানো হয়েছে, যাতে তুমি সময় নষ্ট না করে সবচেয়ে important জায়গাগুলো আগে পড়তে পারো।
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- 📊 **Priority-based chapters** — High / Medium priority দিয়ে সাজানো, exam frequency অনুযায়ী
+- ✅ **Progress tracking** — কোন chapter শেষ করেছো সেটা mark করো, progress bar দেখো
+- 📈 **Dashboard** — সব subject এর overall progress একনজরে
+- 📝 **Important topics** — প্রতিটা chapter এর most asked topics
+- 🔢 **Math problems** — chapter অনুযায়ী গুরুত্বপূর্ণ math সমস্যা
+- 📱 **Mobile friendly** — যেকোনো device এ চলে
+
+---
+
+## Subjects (1st Year)
+
+| Subject | Code | Chapters |
+|---|---|---|
+| ভৌত রসায়ন-১ | 212801 | 8 |
+| অজৈব রসায়ন-১ | — | — |
+| জৈব রসায়ন-১ | — | — |
+
+---
+
+## Tech Stack
+
+- **React** + **Vite**
+- **Tailwind CSS**
+- **React Router DOM**
+- **localStorage** (no backend, no login)
+
+---
+
+## Local এ চালাতে চাইলে
+
+```bash
+git clone https://github.com/aslam70/nuvance.git
+cd nuvance
+npm install
+npm run dev
+```
+
+---
+
+## Who made this?
+
+Made with ❤️ by [Aslam](https://github.com/aslam70) — a self-taught developer from Sirajganj, Bangladesh.
+
+---
+
+_Nuvance — পরীক্ষায় সঠিক জায়গায় পড়ো।_
